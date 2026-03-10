@@ -1,0 +1,76 @@
+{
+  "integrations": {
+    "vscode-void": {
+      "name": "VSCode Void",
+      "description": "AI-powered code editor integration",
+      "version": "1.0.0",
+      "enabled": true,
+      "endpoints": {
+        "completion": "/completions",
+        "chat": "/chat",
+        "analysis": "/analyze"
+      },
+      "features": [
+        "Code completion",
+        "AI chat",
+        "Code analysis",
+        "Refactoring suggestions"
+      ],
+      "authentication": {
+        "type": "bearer",
+        "header": "Authorization"
+      }
+    },
+    "antigravity-ide": {
+      "name": "Antigravity IDE",
+      "description": "Next-generation development environment",
+      "version": "1.0.0",
+      "enabled": true,
+      "endpoints": {
+        "sync": "/sync",
+        "collaborate": "/collaborate",
+        "deploy": "/deploy"
+      },
+      "features": [
+        "Real-time collaboration",
+        "Cloud synchronization",
+        "One-click deployment",
+        "AI-assisted debugging"
+      ],
+      "authentication": {
+        "type": "api-key",
+        "header": "X-API-Key"
+      }
+    },
+    "anythingllm": {
+      "name": "AnythingLLM",
+      "description": "Multi-model LLM platform integration",
+      "version": "1.0.0",
+      "enabled": true,
+      "endpoints": {
+        "chat": "/v1/workspace/:slug/chat",
+        "embeddings": "/v1/workspace/:slug/embeddings",
+        "documents": "/v1/documents"
+      },
+      "features": [
+        "Multi-model LLM support",
+        "Document embedding",
+        "RAG capabilities",
+        "Custom workspace management"
+      ],
+      "authentication": {
+        "type": "bearer",
+        "header": "Authorization"
+      }
+    }
+  },
+  "settings": {
+    "timeout": 30000,
+    "retryAttempts": 3,
+    "retryDelay": 1000,
+    "rateLimit": {
+      "maxRequests": 100,
+      "windowMs": 60000
+    }
+  }
+}
